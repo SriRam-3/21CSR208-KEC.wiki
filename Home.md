@@ -54,4 +54,20 @@ git init,git add <filename>,git commit -m "msg",git checkout -b branchname,
 
 git log,git status,git remote add origin "url",git push origin <branchname>
 
+steps to proceed for commit and push:
+
+1 - create new folder -> open in terminal -> git init
+
+2 - ".git" folder is created 
+
+3 - create a new file and add contents
+
+4 - git add filename -> moves to staging area
+
+5 - git commit -m msg -> commits the change in the branch
+
+6 - git branch -M main -> git remote add origin ->git push origin branchname
+
+
+steps to 
 
