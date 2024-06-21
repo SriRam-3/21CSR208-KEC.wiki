@@ -50,4 +50,8 @@ Git & Github:
 
 commands:
 
-git init,git add <filename>,git commit -m "msg",git checkout -b branchname,git log,git status,git remote add origin "url",git push origin <branchname>
+git init,git add <filename>,git commit -m "msg",git checkout -b branchname,
+
+git log,git status,git remote add origin "url",git push origin <branchname>
+
+
