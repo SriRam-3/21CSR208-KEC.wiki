@@ -69,5 +69,13 @@ steps to proceed for commit and push:
 6 - git branch -M main -> git remote add origin ->git push origin branchname
 
 
-steps to 
+steps to procced for pull request:
+
+1 - create a new branch -> add content to the file -> git add filename -> git commit -m msg -> git push origin branchname
+
+2 - In github go to pull request tab -> new pull request -> choose the base branch and compare branch
+
+3 - click pull request 
+
+4 - if the merge is blocked because of review, once the collaborator approves the change the merging can be done
 
