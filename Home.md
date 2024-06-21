@@ -79,3 +79,12 @@ steps to procced for pull request:
 
 4 - if the merge is blocked because of review, once the collaborator approves the change the merging can be done
 
+Steps to procced for pipeline CI:
+
+1 - Go to github actions tab
+
+2 - start a simple workflow
+
+3 - create the yaml file and commit changes
+
+4 - Go to github actions tab and see the workflow is working or not.
